@@ -4,6 +4,33 @@
 
 SpoonQ is a language to describe problems and solve them on quantum annealer.
 
+## Syntax
+
+- Basic syntax
+- Commands
+- Operators
+- Expressions and Structures
+
+### Commands
+
+- type
+- const
+- different
+- minimize
+- define
+- solve
+- print
+
+### Expressions
+
+- Operators
+- List
+- Hash
+
+### Structures
+
+- Cross product
+
 ## Examples
 
 - Number Partitioning
