@@ -46,6 +46,8 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 - Graph Coloring
 - Clique Cover - pending
 - Job Sequencing - pending
+- Hamilton Cycles and Paths
+- Travelling Salesman
 
 ## Remarks
 
