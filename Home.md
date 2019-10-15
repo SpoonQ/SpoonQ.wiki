@@ -13,21 +13,21 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 
 ## Examples
 
-- [Number Partitioning]
-- [Graph Partitioning]
+- [Number Partitioning](https://github.com/yasuo-ozu/SpoonQ/wiki/Number_Partitioning)
+- [Graph Partitioning](https://github.com/yasuo-ozu/SpoonQ/wiki/Graph_Partitioning)
 - Cliques - pending
 - Binary Integer Linear Programming - pending
 - Exact Cover - pending
-- [Set Packing]
-- [Vertex Cover]
-- [Minimal Maximal Matching]
+- [Set Packing](https://github.com/yasuo-ozu/SpoonQ/wiki/Set_Packing)
+- [Vertex Cover](https://github.com/yasuo-ozu/SpoonQ/wiki/Vertex_Cover)
+- [Minimal Maximal Matching](https://github.com/yasuo-ozu/SpoonQ/wiki/Minimal_Maximal_Matching)
 - Set Cover - pending
 - Knapsack with Integer Weights - pending
-- [Graph Coloring]
+- [Graph Coloring](https://github.com/yasuo-ozu/SpoonQ/wiki/Graph_Coloring)
 - Clique Cover - pending
 - Job Sequencing - pending
-- [Hamilton Cycles and Paths]
-- [Travelling Salesman]
+- [Hamilton Cycles and Paths](https://github.com/yasuo-ozu/SpoonQ/wiki/Hamilton_Cycles_and_Paths)
+- [Travelling Salesman](https://github.com/yasuo-ozu/SpoonQ/wiki/Travelling_Salesman)
 
 ## Remarks
 
