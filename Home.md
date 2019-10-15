@@ -35,11 +35,17 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 
 - Number Partitioning
 - Graph Partitioning
-- Cliques
-- Binary Integer Linear Programming
-- Covering and Packing Problems
-- Problems with Inequalities
-- Coloring Problems
+- Cliques - pending
+- Binary Integer Linear Programming - pending
+- Exact Cover - pending
+- Set Packing
+- Vertex Cover
+- Minimal Maximal Matching
+- Set Cover - pending
+- Knapsack with Integer Weights - pending
+- Graph Coloring
+- Clique Cover - pending
+- Job Sequencing - pending
 
 ## Remarks
 
