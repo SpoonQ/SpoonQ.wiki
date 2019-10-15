@@ -3,13 +3,12 @@
 ## Introduction
 
 SpoonQ is a language to describe problems and solve them on quantum annealer.
+[Japanese](https://github.com/yasuo-ozu/SpoonQ/wiki/Home.ja)
 
 ## Syntax
 
-- Basic syntax
-- Commands
-- Operators
-- Expressions and Structures
+- [Commands](https://github.com/yasuo-ozu/SpoonQ/wiki/Commands)
+- [Operators](https://github.com/yasuo-ozu/SpoonQ/wiki/Operators)
 
 ## Examples
 
