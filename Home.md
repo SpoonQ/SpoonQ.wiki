@@ -29,6 +29,8 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 - [Hamilton Cycles and Paths](https://github.com/yasuo-ozu/SpoonQ/wiki/Hamilton_Cycles_and_Paths)
 - [Travelling Salesman](https://github.com/yasuo-ozu/SpoonQ/wiki/Travelling_Salesman)
 
+These problems can be found on [Lucas A (2014) Ising formulations of many NP problems. Front. Physics 2:5. doi: 10.3389/fphy.2014.00005](https://doi.org/10.3389/fphy.2014.00005)
+
 ## Remarks
 
 This project is supported by Mitou-Target program of [INFORMATION-TECHNOLOGY PROMOTION AGENCY, JAPAN](https://www.ipa.go.jp/index-e.html)
