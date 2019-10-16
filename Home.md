@@ -20,7 +20,7 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 - [Set Packing](https://github.com/yasuo-ozu/SpoonQ/wiki/Set_Packing)
 - [Vertex Cover](https://github.com/yasuo-ozu/SpoonQ/wiki/Vertex_Cover)
 - [Minimal Maximal Matching](https://github.com/yasuo-ozu/SpoonQ/wiki/Minimal_Maximal_Matching)
-- Set Cover - pending
+- [Set Cover](https://github.com/yasuo-ozu/SpoonQ/wiki/Set_Cover) - pending
 - Knapsack with Integer Weights - pending
 - [Graph Coloring](https://github.com/yasuo-ozu/SpoonQ/wiki/Graph_Coloring)
 - Clique Cover - pending
