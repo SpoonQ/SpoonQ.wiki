@@ -12,6 +12,8 @@ SpoonQ is a language to describe problems and solve them on quantum annealer.
 
 ## Examples
 
+The following examples are of old version of SpoonQ.
+
 - [Number Partitioning](https://github.com/yasuo-ozu/SpoonQ/wiki/Number_Partitioning)
 - [Graph Partitioning](https://github.com/yasuo-ozu/SpoonQ/wiki/Graph_Partitioning)
 - Cliques - pending
